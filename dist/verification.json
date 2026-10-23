@@ -1,0 +1,23 @@
+{
+  "file": "AtlasWindows.exe",
+  "format": "PE32+",
+  "architecture": "x86_64",
+  "subsystem": "Windows GUI",
+  "bytes": 2833332,
+  "sha256": "5c6532f0b3566bc599df3db35fa99e65cef83cf3e5ab23091909dceaddf7bf46",
+  "direct_imports": [
+    "COMCTL32.dll",
+    "comdlg32.dll",
+    "GDI32.dll",
+    "HID.DLL",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "SETUPAPI.dll",
+    "SHELL32.dll",
+    "USER32.dll"
+  ],
+  "non_system_runtime_dlls": [],
+  "hardware_effects_verified": false,
+  "windows-self-test.txt": "PASS: 22 protocol/profile assertions",
+  "windows-gui-smoke-test.txt": "PASS: GUI creation, 5 tab switches, profile collection and 4 packet builders; no HID writes."
+}
